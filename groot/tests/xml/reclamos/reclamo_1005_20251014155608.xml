@@ -1,0 +1,45 @@
+<?xml version="1.0" ?>
+<InformeReclamos xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <Encabezado>
+        <RutAfp>
+            <numero>98000100</numero>
+            <dv>8</dv>
+        </RutAfp>
+        <Periodo>2025-10</Periodo>
+        <TotalReclamos>1</TotalReclamos>
+    </Encabezado>
+    <Reclamos>
+        <Reclamo identificadorreclamo="HA439802">
+            <MedioPresentacionReclamo>AFP</MedioPresentacionReclamo>
+            <FechaComprobanteRecepcion>2025-10-14</FechaComprobanteRecepcion>
+            <NumeroReclamoOriginal>HA439802</NumeroReclamoOriginal>
+            <OficinaReceptora>Agencia</OficinaReceptora>
+            <NombreReclamante>
+                <PersonaJuridica>
+                    <razonSocial>HABITAT</razonSocial>
+                    <nombreFantasia>AFP HABITAT</nombreFantasia>
+                </PersonaJuridica>
+            </NombreReclamante>
+            <RutReclamante>
+                <numero>98000100</numero>
+                <dv>8</dv>
+            </RutReclamante>
+            <TipoReclamante>No Afiliado Pensiones</TipoReclamante>
+            <OrigenReclamo>Autosuscripcion</OrigenReclamo>
+            <MateriaReclamada>ID</MateriaReclamada>
+            <NominaInvolucrados>
+                <NombreInvolucrado>
+                    <nombres>Juan</nombres>
+                    <apPaterno>Perez</apPaterno>
+                    <apMaterno>Perez</apMaterno>
+                </NombreInvolucrado>
+                <RutInvolucrado>
+                    <numero>12312348</numero>
+                    <dv>4</dv>
+                </RutInvolucrado>
+                <TipoInvolucrado>Activo</TipoInvolucrado>
+            </NominaInvolucrados>
+            <EstadoReclamo>Pendiente Dictaminacion</EstadoReclamo>
+        </Reclamo>
+    </Reclamos>
+</InformeReclamos>

@@ -1,0 +1,46 @@
+<?xml version="1.0" ?>
+<InformeDictamenes xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <Encabezado>
+        <CodigoAFP>1005</CodigoAFP>
+        <FechaArchivo>2025-10-14</FechaArchivo>
+        <TotalDictamenes>1</TotalDictamenes>
+    </Encabezado>
+    <Dictamenes>
+        <Dictamen>
+            <NumeroReclamoOriginal>HA439802</NumeroReclamoOriginal>
+            <FechaEmision>2025-10-14</FechaEmision>
+            <NominaInvolucrados>
+                <Involucrado>
+                    <NombreInvolucrado>
+                        <nombres>Juan</nombres>
+                        <apPaterno>Perez</apPaterno>
+                        <apMaterno>Perez</apMaterno>
+                    </NombreInvolucrado>
+                    <RutInvolucrado>
+                        <numero>12312348</numero>
+                        <dv>4</dv>
+                    </RutInvolucrado>
+                    <TipoInvolucrado>Activo</TipoInvolucrado>
+                </Involucrado>
+            </NominaInvolucrados>
+            <Estado>DICDST</Estado>
+            <Documentos>
+                <Documento>
+                    <nombre>HA00439802.pdf</nombre>
+                </Documento>
+            </Documentos>
+            <TipoCarga>03</TipoCarga>
+            <AccionesRegularizadoras>
+                <ResolucionAccion>
+                    <Codigo>TRASAL</Codigo>
+                    <EntidadesRelacionadasResolucion>
+                        <EntidadRelacionadaResolucion>
+                            <CodigoAFPRelacionada>1033</CodigoAFPRelacionada>
+                            <EstadoAccionResolucion>ACRACP</EstadoAccionResolucion>
+                        </EntidadRelacionadaResolucion>
+                    </EntidadesRelacionadasResolucion>
+                </ResolucionAccion>
+            </AccionesRegularizadoras>
+        </Dictamen>
+    </Dictamenes>
+</InformeDictamenes>

@@ -1,0 +1,37 @@
+{
+    "afp_regularizadora": {
+        "nombre": "AFP HABITAT S.A",
+        "codigo": "1005",
+        "rut": 98000100,
+        "dv": "8"
+    },
+    "afp_relacionada": {
+        "nombre": "AFP CAPITAL S.A",
+        "codigo": "1033",
+        "rut": 98000000,
+        "dv": "1"
+    },
+    "reclamo": {
+        "id_reclamo": "HA439802"
+    },
+    "datos_reclamo": {
+        "nombre": "reclamo_1005_20251014155608.xml",
+        "ruta": "C:/Automation/apoyo-al-giro/groot/tests/xml/reclamos/reclamo_1005_20251014155608.xml"
+    },
+    "datos_dictamen_1": {
+        "nombre": "dictamen_1005_20251014155735.xml",
+        "ruta": "C:/Automation/apoyo-al-giro/groot/tests/xml/dictamenes/dictamen_1005_20251014155735.xml",
+        "nombre_evidencia": "HA00439802.pdf",
+        "ruta_evidencia": "C:/Automation/apoyo-al-giro/groot/tests/archivos_evidencias/HA00439802.pdf"
+    },
+    "datos_dictamen_2": {
+        "nombre": "dictamen_1005_20251014155830.xml",
+        "ruta": "C:/Automation/apoyo-al-giro/groot/tests/xml/dictamenes/dictamen_1005_20251014155830.xml",
+        "nombre_evidencia": "Evidencia_HA00439802.pdf",
+        "ruta_evidencia": "C:/Automation/apoyo-al-giro/groot/tests/archivos_evidencias/Evidencia_HA00439802.pdf"
+    },
+    "datos_dictamen_3": {
+        "nombre": "dictamen_1005_20251014155931.xml",
+        "ruta": "C:/Automation/apoyo-al-giro/groot/tests/xml/dictamenes/dictamen_1005_20251014155931.xml"
+    }
+}
